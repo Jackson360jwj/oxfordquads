@@ -489,11 +489,18 @@
   "name": "Trinity College",
   "tier": "B",
   "source": "https://www.trinity.ox.ac.uk/visiting",
-  "status": "error",
-  "error": "HTTPSConnectionPool(host='www.trinity.ox.ac.uk', port=443): Max retries exceeded with url:",
   "email": null,
-  "phones": [],
-  "advisories": []
+  "phones": [
+   "01865 279900"
+  ],
+  "advisories": [
+   {
+    "key": "call_first",
+    "say": "The college asks visitors to phone the lodge before setting out.",
+    "evidence": "call the Porter"
+   }
+  ],
+  "status": "ok"
  },
  {
   "name": "University College",
