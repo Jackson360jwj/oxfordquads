@@ -330,10 +330,11 @@
   "name": "Nuffield College",
   "tier": "A",
   "source": "https://www.nuffield.ox.ac.uk/",
-  "email": "info@nuffield.ox.ac.uk",
+  "status": "error",
+  "error": "HTTPSConnectionPool(host='www.nuffield.ox.ac.uk', port=443): Read timed out. (read timeout",
+  "email": null,
   "phones": [],
-  "advisories": [],
-  "status": "ok"
+  "advisories": []
  },
  {
   "name": "Oriel College",
@@ -470,10 +471,21 @@
  {
   "name": "St Peter's College",
   "tier": "B",
-  "source": "https://www.spc.ox.ac.uk/",
-  "email": null,
+  "source": "https://www.spc.ox.ac.uk/connect/visit-college",
+  "email": "porters.lodge@spc.ox.ac.uk",
   "phones": [],
-  "advisories": [],
+  "advisories": [
+   {
+    "key": "call_first",
+    "say": "The college asks visitors to phone the lodge before setting out.",
+    "evidence": "phone the Porters' Lodge"
+   },
+   {
+    "key": "events_close",
+    "say": "Closes for events, exams and ceremonies during the year.",
+    "evidence": "closure and service"
+   }
+  ],
   "status": "ok"
  },
  {

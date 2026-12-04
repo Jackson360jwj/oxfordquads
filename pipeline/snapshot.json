@@ -2,7 +2,7 @@
  {
   "name": "All Souls College",
   "tier": "B",
-  "checked": "2026-12-03T05:04:34+00:00",
+  "checked": "2026-12-04T05:58:38+00:00",
   "url": "https://www.asc.ox.ac.uk/visit-the-college",
   "status": "ok",
   "strength": 2,
@@ -34,7 +34,7 @@
  {
   "name": "Balliol College",
   "tier": "B",
-  "checked": "2026-12-03T05:04:40+00:00",
+  "checked": "2026-12-04T05:58:41+00:00",
   "url": "https://www.balliol.ox.ac.uk/visit-balliol",
   "status": "ok",
   "strength": 2,
@@ -66,7 +66,7 @@
  {
   "name": "Christ Church",
   "tier": "B",
-  "checked": "2026-12-03T05:04:42+00:00",
+  "checked": "2026-12-04T05:58:43+00:00",
   "url": "https://www.chch.ox.ac.uk/visit/tickets-and-information",
   "status": "no-visitor-hours",
   "strength": 0,
@@ -82,7 +82,7 @@
  {
   "name": "Corpus Christi College",
   "tier": "B",
-  "checked": "2026-12-03T05:04:49+00:00",
+  "checked": "2026-12-04T05:58:48+00:00",
   "url": "https://www.ccc.ox.ac.uk/about-corpus/contact-us/visitor-information",
   "status": "weak",
   "strength": 1,
@@ -98,7 +98,7 @@
  {
   "name": "Exeter College",
   "tier": "B",
-  "checked": "2026-12-03T05:04:51+00:00",
+  "checked": "2026-12-04T05:58:51+00:00",
   "url": "https://www.exeter.ox.ac.uk/contact-us/",
   "status": "weak",
   "strength": 1,
@@ -126,7 +126,7 @@
  {
   "name": "Harris Manchester College",
   "tier": "B",
-  "checked": "2026-12-03T05:05:01+00:00",
+  "checked": "2026-12-04T05:58:59+00:00",
   "url": "https://www.hmc.ox.ac.uk/",
   "status": "no-visitor-hours",
   "strength": 0,
@@ -137,7 +137,7 @@
  {
   "name": "Hertford College",
   "tier": "B",
-  "checked": "2026-12-03T05:05:13+00:00",
+  "checked": "2026-12-04T05:59:09+00:00",
   "url": "https://www.hertford.ox.ac.uk/",
   "status": "no-visitor-hours",
   "strength": 0,
@@ -148,7 +148,7 @@
  {
   "name": "Jesus College",
   "tier": "B",
-  "checked": "2026-12-03T05:05:19+00:00",
+  "checked": "2026-12-04T05:59:17+00:00",
   "url": "https://www.jesus.ox.ac.uk/",
   "status": "no-visitor-hours",
   "strength": 0,
@@ -159,7 +159,7 @@
  {
   "name": "Lincoln College",
   "tier": "B",
-  "checked": "2026-12-03T05:05:23+00:00",
+  "checked": "2026-12-04T05:59:22+00:00",
   "url": "https://www.lincoln.ox.ac.uk/discover/the-college/visiting-lincoln/",
   "status": "weak",
   "strength": 1,
@@ -179,7 +179,7 @@
  {
   "name": "Magdalen College",
   "tier": "B",
-  "checked": "2026-12-03T05:05:28+00:00",
+  "checked": "2026-12-04T05:59:28+00:00",
   "url": "https://www.magd.ox.ac.uk/visiting-magdalen-college/",
   "status": "ok",
   "strength": 7,
@@ -255,7 +255,7 @@
  {
   "name": "Mansfield College",
   "tier": "B",
-  "checked": "2026-12-03T05:05:31+00:00",
+  "checked": "2026-12-04T05:59:30+00:00",
   "url": "https://www.mansfield.ox.ac.uk/",
   "status": "no-visitor-hours",
   "strength": 0,
@@ -266,7 +266,7 @@
  {
   "name": "Merton College",
   "tier": "B",
-  "checked": "2026-12-03T05:05:56+00:00",
+  "checked": "2026-12-04T05:59:55+00:00",
   "url": "https://www.merton.ox.ac.uk/visitor-information",
   "status": "ok",
   "strength": 5,
@@ -314,7 +314,7 @@
  {
   "name": "New College",
   "tier": "B",
-  "checked": "2026-12-03T05:05:58+00:00",
+  "checked": "2026-12-04T05:59:57+00:00",
   "url": "https://www.new.ox.ac.uk/visiting-the-college",
   "status": "ok",
   "strength": 6,
@@ -362,10 +362,6 @@
     "kind": "hours/closure"
    },
    {
-    "text": "Friday 27th November - Chapel closed from 1pm to 2pm",
-    "kind": "hours/closure"
-   },
-   {
     "text": "Friday 4th December - Chapel closed from 1pm to 2pm",
     "kind": "hours/closure"
    },
@@ -404,14 +400,18 @@
    {
     "text": "Saturday 3rd July - Cloisters closed from 1:30pm | College closed from 3:30pm",
     "kind": "hours/closure"
+   },
+   {
+    "text": "Friday 9th July - Cloisters closed from 1:30pm | College closed from 3:30pm",
+    "kind": "hours/closure"
    }
   ],
-  "fp": "b2fc854c69c815f2"
+  "fp": "0a9ef0bb0443e149"
  },
  {
   "name": "Oriel College",
   "tier": "B",
-  "checked": "2026-12-03T05:06:03+00:00",
+  "checked": "2026-12-04T06:00:01+00:00",
   "url": "https://www.oriel.ox.ac.uk/visit-oriel/",
   "status": "weak",
   "strength": 1,
@@ -435,7 +435,7 @@
  {
   "name": "St Catherine's College",
   "tier": "B",
-  "checked": "2026-12-03T05:06:11+00:00",
+  "checked": "2026-12-04T06:00:08+00:00",
   "url": "https://www.stcatz.ox.ac.uk/",
   "status": "no-visitor-hours",
   "strength": 0,
@@ -446,7 +446,7 @@
  {
   "name": "St Edmund Hall",
   "tier": "B",
-  "checked": "2026-12-03T05:06:23+00:00",
+  "checked": "2026-12-04T06:00:19+00:00",
   "url": "https://www.seh.ox.ac.uk/discover/explore-teddy-hall/visiting-the-college",
   "status": "ok",
   "strength": 2,
@@ -466,27 +466,23 @@
  {
   "name": "St Hilda's College",
   "tier": "B",
-  "checked": "2026-12-03T05:06:27+00:00",
+  "checked": "2026-12-04T06:00:24+00:00",
   "url": "https://www.st-hildas.ox.ac.uk/",
-  "status": "ok",
-  "strength": 2,
+  "status": "weak",
+  "strength": 1,
   "lines": [
    {
     "text": "Our exciting \u00a325 million fundraising campaign will keep St Hilda\u2019s at the heart of excellence. Giving all of our students the edge, so they can keep turning pioneering ideas into reality.",
     "kind": "/price"
-   },
-   {
-    "text": "1:15pm-1:45pm",
-    "kind": "hours"
    }
   ],
   "closures": [],
-  "fp": "2b40b200a4cf1070"
+  "fp": "d4807498a0716270"
  },
  {
   "name": "St Hugh's College",
   "tier": "B",
-  "checked": "2026-12-03T05:06:29+00:00",
+  "checked": "2026-12-04T06:00:37+00:00",
   "url": "https://www.st-hughs.ox.ac.uk/",
   "status": "no-visitor-hours",
   "strength": 0,
@@ -497,7 +493,7 @@
  {
   "name": "St John's College",
   "tier": "B",
-  "checked": "2026-12-03T05:06:38+00:00",
+  "checked": "2026-12-04T06:00:44+00:00",
   "url": "https://www.sjc.ox.ac.uk/discover/visit-us/",
   "status": "weak",
   "strength": 1,
@@ -529,23 +525,35 @@
  {
   "name": "St Peter's College",
   "tier": "B",
-  "checked": "2026-12-03T05:06:43+00:00",
-  "url": "https://www.spc.ox.ac.uk/",
+  "checked": "2026-12-04T06:00:50+00:00",
+  "url": "https://www.spc.ox.ac.uk/connect/visit-college",
   "status": "weak",
   "strength": 1,
   "lines": [
    {
-    "text": "5:30pm-6:45pm",
+    "text": "Winter vacation closure and service updates",
+    "kind": "/closure"
+   },
+   {
+    "text": "This closure has been planned to enable our staff to enjoy time off with their loved ones over the Winter Vacation period. We wish everyone a very pleasant festive season.",
+    "kind": "/closure"
+   },
+   {
+    "text": "Charge: visiting St Peter's College is free, but donations are welcome",
+    "kind": "/price"
+   },
+   {
+    "text": "Hours: we are open for visitors from 10:00-17:00",
     "kind": "hours"
    }
   ],
   "closures": [],
-  "fp": "076664e5bac48a92"
+  "fp": "d426ae63f543cf74"
  },
  {
   "name": "Somerville College",
   "tier": "B",
-  "checked": "2026-12-03T05:06:48+00:00",
+  "checked": "2026-12-04T06:00:54+00:00",
   "url": "https://www.some.ox.ac.uk/about/visit-us/",
   "status": "weak",
   "strength": 1,
@@ -561,7 +569,7 @@
  {
   "name": "Trinity College",
   "tier": "B",
-  "checked": "2026-12-03T05:06:53+00:00",
+  "checked": "2026-12-04T06:00:59+00:00",
   "url": "https://www.trinity.ox.ac.uk/visiting",
   "status": "ok",
   "strength": 3,
@@ -585,7 +593,7 @@
  {
   "name": "University College",
   "tier": "B",
-  "checked": "2026-12-03T05:07:01+00:00",
+  "checked": "2026-12-04T06:01:01+00:00",
   "url": "https://www.univ.ox.ac.uk/",
   "status": "no-visitor-hours",
   "strength": 0,
@@ -596,7 +604,7 @@
  {
   "name": "Wadham College",
   "tier": "B",
-  "checked": "2026-12-03T05:07:17+00:00",
+  "checked": "2026-12-04T06:01:17+00:00",
   "url": "https://www.wadham.ox.ac.uk/visit-us",
   "status": "ok",
   "strength": 2,
