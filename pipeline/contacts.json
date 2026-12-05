@@ -330,11 +330,10 @@
   "name": "Nuffield College",
   "tier": "A",
   "source": "https://www.nuffield.ox.ac.uk/",
-  "status": "error",
-  "error": "HTTPSConnectionPool(host='www.nuffield.ox.ac.uk', port=443): Read timed out. (read timeout",
-  "email": null,
+  "email": "info@nuffield.ox.ac.uk",
   "phones": [],
-  "advisories": []
+  "advisories": [],
+  "status": "ok"
  },
  {
   "name": "Oriel College",
