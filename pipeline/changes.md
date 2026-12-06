@@ -1,11 +1,6 @@
-# Visitor-hours check — 2026-12-05
+# Visitor-hours check — 2026-12-06
 
-24 colleges read · 1 changed · 8 unreachable
-
-## Changed since last run
-
-### Merton College
-- ~~was:~~ Saturday 17 October, 10am - 12pm, opening from 12pm
+24 colleges read · 0 changed · 8 unreachable
 
 ## Needs a human
 - **Christ Church** — no-visitor-hours: no visitor content found
