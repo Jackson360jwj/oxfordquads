@@ -379,10 +379,11 @@
   "name": "Regent's Park College",
   "tier": "A",
   "source": "https://www.rpc.ox.ac.uk/",
-  "email": "enquiries@regents.ox.ac.uk",
+  "status": "error",
+  "error": "HTTPSConnectionPool(host='www.rpc.ox.ac.uk', port=443): Max retries exceeded with url: / (",
+  "email": null,
   "phones": [],
-  "advisories": [],
-  "status": "ok"
+  "advisories": []
  },
  {
   "name": "Reuben College",
