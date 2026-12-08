@@ -338,23 +338,10 @@
  {
   "name": "Oriel College",
   "tier": "B",
-  "source": "https://www.oriel.ox.ac.uk/visit-oriel/",
-  "email": "lodge@oriel.ox.ac.uk",
-  "phones": [
-   "01865 276585"
-  ],
-  "advisories": [
-   {
-    "key": "check_ahead",
-    "say": "Contact the college in advance to confirm it is open.",
-    "evidence": "contact us in advance"
-   },
-   {
-    "key": "groups_book",
-    "say": "Groups must book ahead rather than turning up.",
-    "evidence": "groups should contact"
-   }
-  ],
+  "source": "https://www.oriel.ox.ac.uk/",
+  "email": null,
+  "phones": [],
+  "advisories": [],
   "status": "ok"
  },
  {
@@ -379,11 +366,10 @@
   "name": "Regent's Park College",
   "tier": "A",
   "source": "https://www.rpc.ox.ac.uk/",
-  "status": "error",
-  "error": "HTTPSConnectionPool(host='www.rpc.ox.ac.uk', port=443): Max retries exceeded with url: / (",
-  "email": null,
+  "email": "enquiries@regents.ox.ac.uk",
   "phones": [],
-  "advisories": []
+  "advisories": [],
+  "status": "ok"
  },
  {
   "name": "Reuben College",
