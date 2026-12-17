@@ -339,10 +339,11 @@
   "name": "Oriel College",
   "tier": "B",
   "source": "https://www.oriel.ox.ac.uk/",
+  "status": "error",
+  "error": "403 Client Error: Forbidden for url: https://www.oriel.ox.ac.uk/",
   "email": null,
   "phones": [],
-  "advisories": [],
-  "status": "ok"
+  "advisories": []
  },
  {
   "name": "Pembroke College",
