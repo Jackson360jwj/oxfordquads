@@ -512,17 +512,12 @@
  {
   "name": "Wadham College",
   "tier": "B",
-  "source": "https://www.wadham.ox.ac.uk/visit-us",
-  "email": "lodge@wadham.ox.ac.uk",
+  "source": "https://www.wadham.ox.ac.uk/groups-visiting-wadham-college",
+  "status": "error",
+  "error": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'",
+  "email": null,
   "phones": [],
-  "advisories": [
-   {
-    "key": "short_notice",
-    "say": "The college reserves the right to close at short notice.",
-    "evidence": "close to visitors without notice"
-   }
-  ],
-  "status": "ok"
+  "advisories": []
  },
  {
   "name": "Wolfson College",
